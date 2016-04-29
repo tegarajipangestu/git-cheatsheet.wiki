@@ -120,7 +120,7 @@ git show [SHA]
 show any object in Git in human-readable format
 
 
-#TRACKING PATH CHANGES
+##TRACKING PATH CHANGES
 Versioning file removes and path changes
 
 ```
