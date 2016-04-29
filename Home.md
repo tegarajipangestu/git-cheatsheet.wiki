@@ -17,7 +17,7 @@
 
 [Rewrite History](https://github.com/tegarajipangestu/git-cheatsheet/#rewrite-history)
 
-[Temporary Commits](https://github.com/tegarajipangestu/git-cheatsheet/#temporarycommits)
+[Temporary Commits](https://github.com/tegarajipangestu/git-cheatsheet/#temporary-commits)
 
 
 
