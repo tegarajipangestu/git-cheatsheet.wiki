@@ -153,7 +153,7 @@ pattern*/
 ```
 Save a file with desired paterns as .gitignore with either direct string matches or wildcard globs.
 
-#SHARE & UPDATE
+##SHARE & UPDATE
 Retrieving updates from another repository and updating local repos
 
 ```
@@ -182,7 +182,7 @@ git pull
 fetch and merge any commits from the tracking remote branch
 
 
-#REWRITE HISTORY
+##REWRITE HISTORY
 Rewriting branches, updating commits and clearing history
 
 ```
@@ -196,7 +196,7 @@ git reset --hard [commit]
 clear staging area, rewrite working tree from specified commit
 
 
-#TEMPORARY COMMITS
+##TEMPORARY COMMITS
 Temporarily store modified, tracked files in order to change branches
 
 ```
