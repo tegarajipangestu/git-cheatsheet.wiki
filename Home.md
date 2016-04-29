@@ -1,13 +1,22 @@
 ##Table of Contents
 [Setup](https://github.com/tegarajipangestu/git-tcheatsheet/wiki#setup)
+
 [Setup & Init](https://github.com/tegarajipangestu/git-cheatsheet/wiki#setup--init)
+
 [Stage & Snapshot](https://github.com/tegarajipangestu/git-cheatsheet/stage--snapshot)
+
 [Branch & Merge](https://github.com/tegarajipangestu/git-cheatsheet/branch--merge)
+
 [Inspect & Compare](https://github.com/tegarajipangestu/git-cheatsheet/inspect--compare)
+
 [Tracking Path Changes](https://github.com/tegarajipangestu/git-cheatsheet/tracking-path-changes)
+
 [Ignoring Patterns](https://github.com/tegarajipangestu/git-cheatsheet/ignoring-patterns)
+
 [Share & Update](https://github.com/tegarajipangestu/git-cheatsheet/share--update)
+
 [Rewrite History](https://github.com/tegarajipangestu/git-cheatsheet/rewrite-history)
+
 [Temporary Commits](https://github.com/tegarajipangestu/git-cheatsheet/temporarycommits)
 
 
