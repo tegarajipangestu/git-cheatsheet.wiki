@@ -1,5 +1,5 @@
 ##Table of Contents
-[Setup](https://github.com/tegarajipangestu/git-tcheatsheet/wiki#setup)
+[Setup](https://github.com/tegarajipangestu/git-cheatsheet/wiki#setup)
 
 [Setup & Init](https://github.com/tegarajipangestu/git-cheatsheet/wiki#setup--init)
 
